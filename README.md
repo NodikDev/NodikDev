@@ -1,5 +1,4 @@
-## Hi there 👋
-
+## I'm clever(maybe)
 <!--
 **NodikDev/NodikDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
